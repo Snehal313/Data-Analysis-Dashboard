@@ -16,3 +16,7 @@ The dataset was cleaned and organized to analyze important metrics like total re
 
 ## Project Outcome:
 The final dashboard helps identify top-selling products, sales trends, and customer demand, supporting better business decisions.
+
+## Final Conclusion
+The Cafe Sales Analysis Dashboard helps convert raw sales data into meaningful business insights.
+Using Excel tools like Pivot Tables, formulas, and charts, the project provides a simple yet effective way to monitor sales performance.
