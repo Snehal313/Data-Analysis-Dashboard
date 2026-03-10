@@ -1,4 +1,5 @@
 #Cafe-Sales-Analysis(Interactive Dashboard Creation Using MS Excel)
+
 ##Project Overview
 This project analyzes cafe sales data using Microsoft Excel to understand sales performance, product demand, and revenue trends.
 The dashboard provides a clear visual representation of important business metrics such as total revenue, total quantity sold, and product-wise sales performance.
